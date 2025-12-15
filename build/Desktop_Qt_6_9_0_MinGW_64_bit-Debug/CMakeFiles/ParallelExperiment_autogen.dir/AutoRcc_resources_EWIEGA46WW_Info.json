@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "D:/MyProgram/QtCode/ParallelExperiment/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/ParallelExperiment_autogen",
+	"CMAKE_BINARY_DIR" : "D:/MyProgram/QtCode/ParallelExperiment/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/MyProgram/QtCode/ParallelExperiment/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/MyProgram/QtCode/ParallelExperiment",
+	"CMAKE_SOURCE_DIR" : "D:/MyProgram/QtCode/ParallelExperiment",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "D:/MyProgram/QtCode/ParallelExperiment/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/ParallelExperiment_autogen/include",
+	"INPUTS" : [ "D:/MyProgram/QtCode/ParallelExperiment/icons/chevron-down.xpm" ],
+	"LOCK_FILE" : "D:/MyProgram/QtCode/ParallelExperiment/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ParallelExperiment_autogen.dir/AutoRcc_resources_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "resources" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_resources.cpp",
+	"RCC_EXECUTABLE" : "D:/Qt/qtsoftware/6.9.0/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/MyProgram/QtCode/ParallelExperiment/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/ParallelExperiment_autogen.dir/AutoRcc_resources_EWIEGA46WW_Used.txt",
+	"SOURCE" : "D:/MyProgram/QtCode/ParallelExperiment/resources.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
